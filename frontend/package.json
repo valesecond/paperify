@@ -1,0 +1,29 @@
+{
+  "name": "paperify-frontend",
+  "version": "1.0.0",
+  "description": "Frontend web do Paperify (HTML, CSS e JS puro)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "paperify",
+    "frontend",
+    "html",
+    "pdf"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "pdfjs-dist": "^5.4.530"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

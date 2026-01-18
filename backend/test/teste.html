@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+
+<head>
+    <meta charset='UTF-8'>
+    <title>Documento Oficial</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 50px;
+            color: #000
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin: 0;
+            letter-spacing: 1px
+        }
+
+        .header p {
+            font-size: 14px;
+            margin: 5px 0 0 0
+        }
+
+        .content {
+            margin: 40px 0;
+            line-height: 1.6;
+            font-size: 16px
+        }
+
+        .content p {
+            margin: 15px 0
+        }
+
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 12px;
+            color: #555;
+            border-top: 1px solid #000;
+            padding-top: 10px
+        }
+
+        .signature {
+            margin-top: 60px;
+            display: flex;
+            justify-content: space-between
+        }
+
+        .signature div {
+            text-align: center
+        }
+
+        .signature .line {
+            border-top: 1px solid #000;
+            margin-top: 60px;
+            width: 200px;
+            margin-left: auto;
+            margin-right: auto
+        }
+    </style>
+</head>
+
+<body>
+    <div class='header'>
+        <h1>Instituição Exemplar</h1>
+        <p>Documento Oficial de Validação</p>
+    </div>
+    <div class='content'>
+        <p>Certificamos que <strong>{{name}}</strong> é registrado nesta instituição e que os dados fornecidos são
+            verídicos.</p>
+        <p>Data de emissão: <strong>{{date}}</strong></p>
+        <p>Número do documento: <strong>{{documentNumber}}</strong></p>
+        <p>Este documento é válido para todos os fins legais e administrativos.</p>
+    </div>
+    <div class='signature'>
+        <div>
+            <div class='line'></div>
+            <p>Diretor</p>
+        </div>
+        <div>
+            <div class='line'></div>
+            <p>Secretário</p>
+        </div>
+    </div>
+    <div class='footer'>Documento gerado pelo Paperify - Sistema Oficial</div>
+</body>
+
+</html>"

@@ -1,0 +1,35 @@
+{
+  "name": "paperify-backend",
+  "version": "1.0.0",
+  "description": "HTML to PDF rendering engine using Puppeteer",
+  "main": "src/index.js",
+  "bin": {
+    "paperify": "bin/paperify.js"
+  },
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "arangojs": "^10.1.2",
+    "commander": "^14.0.2",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.19",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.2.1",
+    "express-validator": "^7.3.1",
+    "handlebars": "^4.7.8",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "puppeteer": "^24.35.0",
+    "xss": "^1.0.15"
+  },
+  "devDependencies": {
+    "depcheck": "^1.4.7",
+    "nodemon": "^3.1.11"
+  }
+}

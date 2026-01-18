@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paperify</title>
+  <meta name="description" content="Paperify — geração, visualização e gerenciamento de documentos PDF.">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="/css/index.css">
+</head>
+
+<body>
+
+  <div id="global-loading" class="loading-overlay hidden">
+    <div class="loading-content text-center">
+      <img src="/images/loading.gif" alt="Carregando..." class="loading-gif" />
+    </div>
+  </div>
+
+  <header id="menu"></header>
+
+  <main id="main-app">
+    <div id="app"></div>
+  </main>
+
+  <!-- JS -->
+  <script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script type="module" src="/vendor/pdfjs/pdf.min.mjs"></script>
+  <script type="module" src="/js/app.js"></script>
+  <script type="module" src="/js/index.js"></script>
+</body>
+
+
+</html>
